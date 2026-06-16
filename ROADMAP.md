@@ -12,7 +12,7 @@ Every task is ordered. Don't start a task if its dependencies aren't done. Each 
 > No one moves to Phase 1 until every task here is done.
 
 - [ ] **W0-1** — Install Go 1.22+, Docker, Docker Compose, and Node.js 20+ on all 3 machines
-- [X] @vitin **W0-2** — Create the GitHub repository and add all 3 as collaborators
+- [X] **W0-2** — Create the GitHub repository and add all 3 as collaborators
 - [ ] **W0-3** — Set up the folder structure (`cmd/`, `internal/`, `pkg/`, `migrations/`, `frontend/`, `docker/`)
 - [ ] **W0-4** — Create `go.mod` and initialize the Go module (`github.com/your-org/quackjudge`)
 - [ ] **W0-5** — Write the first `docker-compose.yml` with PostgreSQL and Redis services
